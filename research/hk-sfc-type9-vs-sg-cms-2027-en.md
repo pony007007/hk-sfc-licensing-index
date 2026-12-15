@@ -31,7 +31,7 @@ Launch the zero-PII [Line 4 HK Licensing Workbench](https://license.aiying.cc/en
 
 ---
 
-![SFC Type 9 RO Single-Firm Lock-In & 2-RO Statutory Floor](../charts/sfc_t9_ro_scarcity_2026.webp)
+![SFC Type 9 RO Single-Firm Lock-In & 2-RO Statutory Floor](../charts/sfc_t9_ro_scarcity_2026_en.webp)
 *Figure: Empirical RO lock-in (97.75%) and 2-RO floor (58.3%) underlying Section 132 completion conditions.*
 
 ## 2. Statutory Citation vs. Market Reality
