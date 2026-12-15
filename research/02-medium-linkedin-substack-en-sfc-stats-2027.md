@@ -31,10 +31,10 @@ Across all **2,559** active Type 9 organisations, three exact license profiles (
 
 > **Methodology Reconciliation (`595` Exact vs. `738` Inclusive `1+4+9+`)**: The **595** figure represents firms holding **strictly** Type 1 + Type 4 + Type 9 with no additional regulated activities (`exact_active_ra_set_per_org`). When measured on an **inclusive** basis (`inclusive_ra_presence_for_1_4_9_flags`—firms holding Type 1, 4, and 9 alongside optional additional activities such as Type 2, 5, 6, or 7), the total rises to **738** firms (595 exact `1+4+9` + 143 multi-RA firms such as `1+4+6+9` [37] and `1+2+4+9` [35]). Both figures reconcile identically in `hk-sfc-stats.json`.
 
-![10-Year Net Expansion of HK SFC Type 9 Firms (2017–2026)](../charts/sfc_t9_10yr_trend_2026.webp)
+![10-Year Net Expansion of HK SFC Type 9 Firms (2017–2026)](../charts/sfc_t9_10yr_trend_2026_en.webp)
 *Chart 1: Annual Type 9 approvals vs. exits and net expansion through Nov 30, 2026 (AiYing Research).*
 
-![Type 9 Exact RA Combinations & District Concentration](../charts/sfc_t9_combo_district_2026.webp)
+![Type 9 Exact RA Combinations & District Concentration](../charts/sfc_t9_combo_district_2026_en.webp)
 *Chart 2: Exact active license combinations and Central/Wan Chai geographic clustering.*
 
 ### 2. Why "Rent-a-RO" Structures Do Not Survive 2027 Scrutiny
@@ -45,7 +45,7 @@ Under the Securities and Futures Ordinance (Cap. 571), every Licensed Corporatio
 
 Equally important for institutional buyers reviewing public data: the remaining **65** zero-RO Type 9 records are not dormant shells ready for instant takeover—**36** are HKMA-regulated banks operating as Registered Institutions (supervised via Executive Officers), leaving only **29** non-RI transition entities.
 
-![SFC Type 9 RO Single-Firm Lock-In & 2-RO Statutory Floor](../charts/sfc_t9_ro_scarcity_2026.webp)
+![SFC Type 9 RO Single-Firm Lock-In & 2-RO Statutory Floor](../charts/sfc_t9_ro_scarcity_2026_en.webp)
 *Chart 3: 97.75% single-firm RO lock-in and 58.3% 2-RO statutory floor concentration.*
 
 ### 3. Licensing Conditions & Virtual Asset Scarcity (Only 121 Type 9 VA Firms)
