@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>AiYing Research — 2027 Hong Kong SFC Licensing &amp; Exit Peer Institutional Brief (ZH / EN)</title>
+<style>
+  @page {
+    size: A4;
+    margin: 10mm 12mm;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #0f172a;
+    background: #ffffff;
+    font-size: 8.8pt;
+    line-height: 1.35;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    page-break-after: always;
+    position: relative;
+    padding-bottom: 2mm;
+  }
+  .page:last-child {
+    page-break-after: auto;
+  }
+  .masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2px solid #0a1128;
+    padding-bottom: 5px;
+    margin-bottom: 7px;
+  }
+  .brand-kicker {
+    font-size: 7.5pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #084cc0;
+    text-transform: uppercase;
+    margin-bottom: 1px;
+  }
+  .masthead h1 {
+    margin: 0;
+    font-size: 13.5pt;
+    line-height: 1.18;
+    color: #0a1128;
+    font-weight: 800;
+  }
+  .masthead .sub {
+    margin-top: 2px;
+    font-size: 8.2pt;
+    color: #475569;
+  }
+  .meta-pill {
+    text-align: right;
+    font-size: 7.4pt;
+    color: #334155;
+    line-height: 1.3;
+  }
+  .meta-pill strong {
+    color: #0a1128;
+  }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    margin-bottom: 7px;
+  }
+  .kpi-card {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-top: 2.5px solid #084cc0;
+    border-radius: 5px;
+    padding: 5px 8px;
+  }
+  .kpi-val {
+    font-size: 12.2pt;
+    font-weight: 800;
+    color: #0a1128;
+    line-height: 1.12;
+  }
+  .kpi-lbl {
+    font-size: 7.4pt;
+    color: #334155;
+    margin-top: 1px;
+  }
+  .kpi-en {
+    font-size: 6.9pt;
+    color: #64748b;
+  }
+  h2 {
+    margin: 6px 0 4px;
+    font-size: 10pt;
+    color: #0a1128;
+    border-left: 3.5px solid #084cc0;
+    padding-left: 6px;
+    font-weight: 700;
+  }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .box {
+    background: #ffffff;
+    border: 1px solid #dbe4f0;
+    border-radius: 5px;
+    padding: 6px 8px;
+  }
+  .box-tint {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 6px 8px;
+  }
+  .box h3, .box-tint h3 {
+    margin: 0 0 3px;
+    font-size: 8.7pt;
+    color: #084cc0;
+    font-weight: 700;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.9pt;
+    margin: 4px 0 6px;
+  }
+  th {
+    background: #0a1128;
+    color: #ffffff;
+    text-align: left;
+    padding: 4px 5px;
+    font-weight: 600;
+  }
+  td {
+    padding: 3.5px 5px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+  .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  ul {
+    margin: 3px 0;
+    padding-left: 14px;
+  }
+  li {
+    margin-bottom: 2px;
+  }
+  .callout {
+    background: #eef2ff;
+    border-left: 3px solid #084cc0;
+    padding: 5px 8px;
+    border-radius: 0 5px 5px 0;
+    font-size: 8pt;
+    margin: 5px 0;
+  }
+  .warn-callout {
+    background: #fefce8;
+    border-left: 3px solid #ca8a04;
+    padding: 5px 8px;
+    border-radius: 0 5px 5px 0;
+    font-size: 8pt;
+    margin: 5px 0;
+  }
+  .link-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 8px;
+    font-size: 7.6pt;
+  }
+  .link-item {
+    background: #f8fafc;
+    border: 1px solid #dbe4f0;
+    border-radius: 4px;
+    padding: 4px 7px;
+  }
+  .link-item strong {
+    display: block;
+    color: #0a1128;
+    margin-bottom: 1px;
+  }
+  .link-item a {
+    color: #084cc0;
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .footer-bar {
+    margin-top: 7px;
+    border-top: 1px solid #cbd5e1;
+    padding-top: 4px;
+    font-size: 7.2pt;
+    color: #64748b;
+    display: flex;
+    justify-content: space-between;
+  }
+  .badge {
+    display: inline-block;
+    background: #084cc0;
+    color: #ffffff;
+    font-size: 7.3pt;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 999px;
+    margin-right: 4px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: BUY-SIDE 2027 SFC STATS & THRESHOLDS ==================== -->
+<div class="page">
+  <div class="masthead">
+    <div>
+      <div class="brand-kicker">AiYing Research · Institutional Briefing 2027 Q1</div>
+      <h1>香港金融牌照市场实证与双向并购/退出同行简报（中英双语）</h1>
+      <div class="sub">2027 Hong Kong SFC Licensing Supply, Statutory Thresholds &amp; Orderly Exit Institutional Brief</div>
+    </div>
+    <div class="meta-pill">
+      <strong>Data Cutoff:</strong> 2026-11-30 (PDPO Zero PII)<br>
+      <strong>Publisher:</strong> AiYing Management Consulting Ltd.<br>
+      <strong>Ref:</strong> <code>#ref=peer-brief-2027q1</code> · Page 1 / 3
+    </div>
+  </div>
+
+  <div class="kpi-row">
+    <div class="kpi-card">
+      <div class="kpi-val">2,559</div>
+      <div class="kpi-lbl">活跃第 9 类（资管）机构</div>
+      <div class="kpi-en">2,494 RO-staffed + 36 RI + 29 zero-RO</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">97.75%</div>
+      <div class="kpi-lbl">RO 单一机构任职锁定率</div>
+      <div class="kpi-en">6,082 / 6,222 unique Type 9 ROs</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">74.8%</div>
+      <div class="kpi-lbl">仅限专业投资者（PI Only）</div>
+      <div class="kpi-en">Only 25.2% (645) hold client assets</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">121 / 184</div>
+      <div class="kpi-lbl">9 号牌 VA / 全港 VA 机构</div>
+      <div class="kpi-en">4.7% of Type 9 carry VA conditions</div>
+    </div>
+  </div>
+
+  <h2>一、买方视角：2027 香港 SFC 持牌供需底牌与组合口径对账 | Buy-Side Supply &amp; Licensing Structure</h2>
+  <p style="margin: 3px 0 6px;">
+    基于 AiYing Research 对截至 <strong>2026-11-30</strong> 香港证监会（SFC）公开登记册（<strong>5,861 家机构 / 138,717 名个人持牌记录</strong>，严守香港 PDPO 零个人私隐）的全量 SQL 清洗：2026 年截至 11 月底第 9 类新批 208 家、退牌 40 家（净增 <strong>+168 家</strong>，创近 8 年新高）。但市场有效供给高度收紧——<strong>58.3%（1,454 家）</strong>配 RO 法团紧贴 2 名 RO 法定底线，另有 <strong>111 家</strong>处于 1 名 RO 过渡预警区，传统“外借挂靠 RO”模式已结构性失效。
+  </p>
+
+  <div class="callout">
+    <strong>组合口径精确对账（595 vs 738）| Combo Reconciliation:</strong>
+    全港活跃 9 号牌前三大精确组合（<code>exact_active_ra_set_per_org</code>）为 <strong>4+9（1,129 家 / 44.1%）</strong>、<strong>1+4+9（595 家 / 23.3%）</strong> 与 <strong>纯 9 号牌（590 家 / 23.1%）</strong>。若按宽口径（<code>inclusive_ra_presence_for_1_4_9_flags</code>，即同时持有 1+4+9 且允许叠加 2/5/6/7 类牌照），全港合计 <strong>738 家</strong>（595 家纯 1+4+9 + 143 家复合持牌主体）。
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>牌照 / 监管框架<br>License / Regime</th>
+        <th>主管机构<br>Regulator</th>
+        <th class="num">活跃机构<br>Active Orgs</th>
+        <th class="num">法定最低股本 / 速动资金<br>Statutory Capital / FRR</th>
+        <th>关键人手与合规门槛<br>Key Staffing &amp; Practitioner Thresholds</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>SFC Type 9</strong><br>Asset Management</td>
+        <td>HK SFC<br>(Cap. 571)</td>
+        <td class="num">2,559</td>
+        <td class="num">纯 PI 不持客产：股本 0 / FRR 10 万港元<br>持客产：股本 500 万 / FRR 300 万港元</td>
+        <td>至少 2 名 RO（≥1 名常驻香港执行董事）；VA ≥ 10% GAV 须申 VA Uplift（目前仅 121 家）。据市场及顾问实务口径，首年 P&amp;L 运营约 HK$1.65M–4.53M。</td>
+      </tr>
+      <tr>
+        <td><strong>SFC Type 1 / Type 4</strong><br>Dealing / Advising</td>
+        <td>HK SFC<br>(Cap. 571)</td>
+        <td class="num">T1: 1,627<br>T4: 2,370</td>
+        <td class="num">T1 持客产：股本 1,000 万 / FRR 300 万<br>T1 介绍型：股本 500 万 / FRR 50 万</td>
+        <td>T1 含 109 家银行 RI + 1,490 家配 RO 法团 + 28 家过渡壳；T1 含 VA 条件 145 家（8.9%），T4 含 VA 条件 148 家（6.2%）。</td>
+      </tr>
+      <tr>
+        <td><strong>VATP &amp; Stablecoin</strong><br>VA Platform / Issuer</td>
+        <td>SFC / HKMA<br>(Cap. 615 / 656)</td>
+        <td class="num">VA Total:<br>184 (SFC)</td>
+        <td class="num">VATP：实缴 500 万 / FRR ≥300 万或 12 月开支<br>稳定币发行人：实缴 ≥2,500 万港元</td>
+        <td>VATP 要求 98% 客户资产冷钱包托管 + Phase 1 &amp; 2 独立外部评估；《稳定币条例》（Cap. 656）要求全额高流动性储备隔离与面值赎回。</td>
+      </tr>
+      <tr>
+        <td><strong>MSO &amp; TCSP</strong><br>Remittance / Trust</td>
+        <td>HK C&amp;ED / CR<br>(Cap. 615)</td>
+        <td class="num">2-yr MSO /<br>TCSP Reg.</td>
+        <td class="num">无固定 FRR 下限（独立实体商业办公硬核查）</td>
+        <td>MSO 须通过海关现场笔试/面试及严格银行 EDD 审查；TCSP 仅覆盖信托/公司秘书与托管受托职责，<strong>不可替代 1/9 号牌</strong>。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="two-col">
+    <div class="box-tint">
+      <h3>买方新设 vs 现成收购 3 项硬核实务分界</h3>
+      <ul>
+        <li><strong>时间与确定性</strong>：新设通常需 5–9 个月（含 1–2 轮 SFC Query 补件）；S.132 股权收购审理约 3–6 个月，但若同步换全部 RO 及业务范围，周期趋近新设。</li>
+        <li><strong>S.132 红线</strong>：持有或控制超过 10%（&gt;10%）投票权须事前获 SFC 书面批准，未经批准先行过户属刑事违法。</li>
+        <li><strong>银行账户测试</strong>：老牌壳常见存量商业/信托户，但变更 UBO 后银行仍会触发 KYC 复核，交割前须预沟通容忍度。</li>
+      </ul>
+    </div>
+    <div class="box-tint">
+      <h3>Buy-Side Takeaways for Institutional Advisors</h3>
+      <ul>
+        <li><strong>P&amp;L vs. Balance Sheet</strong>: HK$100k liquid capital (non-client-asset Type 9) is retained balance-sheet capital, not sunk expense.</li>
+        <li><strong>VA 10% Threshold</strong>: Portfolios reaching ≥10% GAV in virtual assets require SFC VA Uplift approval + qualified custodian agreements.</li>
+        <li><strong>Fund &amp; Tax Synergy</strong>: HK OFC (with SFC grant) / LPF paired with 2025/26 UFE &amp; FIHV digital asset tax exemptions (2+ FT staff, ≥HK$2M HK opex).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bar">
+    <span>AiYing Research · AIYING MANAGEMENT CONSULTING LIMITED (Non-Law-Firm Advisory)</span>
+    <span>Source: https://license.aiying.cc/data/hk-sfc-stats.json · Zero PII</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2: SELL-SIDE S.132 VS S.195 & D1 4 VARIABLES ==================== -->
+<div class="page">
+  <div class="masthead">
+    <div>
+      <div class="brand-kicker">AiYing Research · Sell-Side Exit &amp; Valuation Framework</div>
+      <h1>卖方合规退出：S.132 股权转让 vs S.195 主动注销与 D1 估值四维标尺</h1>
+      <div class="sub">Sell-Side Residual Value: SFO Section 132 Share Transfer vs. Section 195 License Surrender &amp; D1 4 Valuation Variables</div>
+    </div>
+    <div class="meta-pill">
+      <strong>Statutory Basis:</strong> Cap. 571 S.132 / S.135 / S.156 / S.195<br>
+      <strong>Compliance Guard:</strong> D1 4-Variable Rule Enforced<br>
+      <strong>Ref:</strong> <code>#ref=peer-brief-2027q1</code> · Page 2 / 3
+    </div>
+  </div>
+
+  <h2>二、卖方退出路径对比：S.132 控权人变更转让 vs S.195 主动交还牌照残值 | Exit Pathways</h2>
+  <p style="margin: 3px 0 6px;">
+    对于战略收缩、基金清盘或重组架构的香港持牌法团（1/4/9 号牌）原股东，直接依据《证券及期货条例》第 195 条（S.195）向 SFC 申请撤销牌照往往不仅**无法回收既有牌照与合规基建残值**，还需承担审计收尾、保留 7 年法定账簿（S.156(2)）、清退客户资产及通知期内的持续合规成本。相比之下，在确保历史合规洁净的前提下，通过 <strong>S.132 控权人变更（股权转让）</strong> 实现有序退出，可将长期合规投入转化为可核验的机构转让残值。
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>对比维度<br>Dimension</th>
+        <th>路径 A：S.132 控权人变更（股权转让退出）<br>Section 132 Share Transfer Exit</th>
+        <th>路径 B：S.195 主动交还牌照（停业注销）<br>Section 195 Voluntary License Surrender</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>法例依据与程序</strong><br>Statutory Procedure</td>
+        <td>买方须就持有或控制超过 10%（&gt;10%）股权/投票权成为大股东向 SFC 提交 S.132 事前申请；同期按 S.135(1) 披露营业处所、业务范围或主要人员变更，获批后交割（Completion）。</td>
+        <td>须先清理全部受规管客户资产及在途合约，提交 S.195 撤销申请及经审计结业账目（Cap. 571U s.4），SFC 刊宪及核准后牌照永久失效。</td>
+      </tr>
+      <tr>
+        <td><strong>既有投入残值回收</strong><br>Residual Value Recovery</td>
+        <td><strong>可完整变现机构合规残值</strong>：保留 SFC 牌照批文、银行运营/托管户关系、成熟内控体系及历史洁净经营记录，抵销前期沉没成本。</td>
+        <td><strong>残值归零</strong>：牌照资质、银行账户及机构主体历史随注销归零；此外还须自行支付结业审计、清盘/休眠公司秘书及 7 年档案保管费用。</td>
+      </tr>
+      <tr>
+        <td><strong>典型周期（实务口径）</strong><br>Indicative Timeline</td>
+        <td><em>据市场及顾问实务口径</em>：保密尽调 3–6 周 + SFC S.132 审批约 <strong>3–6 个月</strong>；交割条件透明，买方自配新 RO 同步报批。</td>
+        <td><em>据市场及顾问实务口径</em>：清退客产与结业审计通常需 <strong>4–9 个月</strong>（若存在未决查询或托管资产对账，周期显著拉长）。</td>
+      </tr>
+      <tr>
+        <td><strong>保密与合规风控</strong><br>Confidentiality &amp; NDA</td>
+        <td>严格采用<strong>匿名编号（Blind Teaser）+ 双边 NDA + 脱敏数据室</strong>分步披露，买方未签 NDA 前不披露公司名称、CE 编号及银行明细。</td>
+        <td>停业公告及撤销登记最终反映于 SFC 公开记录；处理不当易引发市场或客户对原股东偿付能力的误解。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>三、D1 合规估值四维标尺（唯一允许的壳估值变量）| D1 4-Variable Valuation Framework</h2>
+  <div class="warn-callout">
+    <strong>合规铁律（D1 Compliance Lock）</strong>：本简报及 AiYing 全矩阵对香港持牌法团转让价值的评估严格锁定以下 <strong>4 项可核验客观变量</strong>。<strong>严禁将“原 RO 是否留任（prior RO retention）”列为牌照壳溢价或估值变量</strong>——SPA 交割中仅依据法定连续性要求安排新任 RO 获 SFC 书面批准作为交割先决条件。
+  </div>
+
+  <div class="two-col" style="margin-top: 6px;">
+    <div class="box">
+      <h3>1. 牌照权限与附带条件 | License Scope &amp; Conditions</h3>
+      <p style="margin:0;">1/4/9 组合完整性（如 595 家精确 1+4+9 或 1,129 家 4+9）、是否获准持有客户资产（仅 25.2% 9 号牌具备）、是否突破 PI Only 限制、以及是否已获批虚拟资产（VA）升级条款（仅 121 家 9 号牌具备）。</p>
+    </div>
+    <div class="box">
+      <h3>2. 既有业务及存量状态 | Existing Business Footprint</h3>
+      <p style="margin:0;">区分“零历史在途合约的纯洁净空壳”与“附带存量客户委托/AUM 的运营实体”；后者须在尽调期核验客户合约更新（Novation）、返佣条款及潜在或有负债。</p>
+    </div>
+    <div class="box">
+      <h3>3. 香港活跃银行账户配置 | Active HK Bank Accounts</h3>
+      <p style="margin:0;">标的机构是否持有可正常运作的香港发钞行/外资行商业运营账户及客户隔离信托账户（Client Trust Account），并核查大股东变更后银行 KYC 复核容忍度。</p>
+    </div>
+    <div class="box">
+      <h3>4. 历史合规与股权洁净度 | Compliance &amp; Audit Cleanliness</h3>
+      <p style="margin:0;">过往 36 个月 SFC 往来函件与视察报告（无未了结 Deficiency Letter）、近 12–24 个月 FRR 月报无触及 120% 预警或逾期纪录、审计无保留意见及清晰无争议的股权穿透链。</p>
+    </div>
+  </div>
+
+  <div class="callout" style="margin-top: 8px;">
+    <strong>卖方保密挂牌与尽调支持（Sell-Side Confidential Desk）</strong>：合作律所、基金行政或审计同行若遇客户拟退出香港 1/4/9 号牌主体，可通过 <code>https://license.aiying.cc/en/selling-licenses/#ref=peer-brief-2027q1</code> 或 <code>/contact/?side=seller#ref=peer-brief-2027q1</code> 发起匿名初评，全程签署双边保密协议（NDA），严守 PDPO 零泄露原则。
+  </div>
+
+  <div class="footer-bar">
+    <span>D1 Compliant: 4 Objective Valuation Variables Only · Zero Prior RO Retention Premium</span>
+    <span>AiYing Research · Page 2 / 3</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 3: NON-COMPETE ALLY MANIFESTO & ATTRIBUTION LINKS ==================== -->
+<div class="page">
+  <div class="masthead">
+    <div>
+      <div class="brand-kicker">AiYing Partner Ecosystem · Non-Compete Ally Manifesto</div>
+      <h1>非竞争盟友合作宣言与同行权威引用索引</h1>
+      <div class="sub">Non-Compete Ally Manifesto for Law Firms, Fund Admins, Family Offices &amp; Audit Partners</div>
+    </div>
+    <div class="meta-pill">
+      <strong>Legal Status:</strong> Non-Law-Firm Advisory<br>
+      <strong>Entity:</strong> AIYING MANAGEMENT CONSULTING LIMITED<br>
+      <strong>Ref:</strong> <code>#ref=peer-brief-2027q1</code> · Page 3 / 3
+    </div>
+  </div>
+
+  <h2>四、非竞争盟友合作宣言 | Non-Compete Ally Manifesto</h2>
+  <p style="margin: 3px 0 6px;">
+    <strong>AIYING MANAGEMENT CONSULTING LIMITED（AiYing 艾盈）</strong> 定位为跨境金融与虚拟资产持牌领域的<strong>实操合规顾问与数据研究机构</strong>，<strong>并非香港或任何司法管辖区的持牌律师事务所</strong>，不从事诉讼、法定保留法律意见书出具或持牌审计鉴证业务。正因清晰的能力边界，AiYing 天然成为香港及出海律所、基金行政管理人（Fund Admin）、核数师（CPA）、独立董事及家办架构师的<strong>零利益冲突盟友</strong>：
+  </p>
+
+  <div class="two-col">
+    <div class="box-tint">
+      <h3>我们对同行的 4 项非竞争承诺（中文）</h3>
+      <ul>
+        <li><strong>绝不抢夺法律/审计主权</strong>：客户涉及基金私募备忘录（PPM）、SPA 法律文本、税务鉴证或法定审计时，100% 由合作律所与 CPA 主导并直接向客户收费。</li>
+        <li><strong>补齐实操“最后一公里”</strong>：承接律所不愿重投入的环节——SFC WINGS 申报底稿组装、RO/MIC 岗位匹配建议、银行开户 EDD 凭证闭环、以及 S.132 买卖双边标的保密撮合。</li>
+        <li><strong>双向尊重客户归属</strong>：同行转介客户全程保留转介方作为牵头法律/税务顾问；AiYing 只输出牌照落地、监管沟通及开放数据支持，绝不越界切客。</li>
+        <li><strong>绝不作出违规承诺</strong>：严守 SFC/HKMA 合规红线，绝不宣称“包过/100% 获批”，共同维护合作联盟的机构声誉。</li>
+      </ul>
+    </div>
+    <div class="box-tint">
+      <h3>Our 4 Non-Compete Commitments (English)</h3>
+      <ul>
+        <li><strong>Zero Practice Overlap</strong>: AiYing is a regulatory &amp; licensing consultancy—<strong>not a law firm</strong> or CPA practice. Reserved legal opinions, SPAs, and statutory audits stay 100% with partner counsel.</li>
+        <li><strong>Execution Heavy-Lifting</strong>: We handle WINGS filing preparation, licensing business plans, banking EDD packs, and blind-matched S.132 deal sourcing.</li>
+        <li><strong>Partner Lead Protection</strong>: Referring law firms, MFOs, and fund admins retain primary client relationship ownership across every engagement.</li>
+        <li><strong>Empirical &amp; PDPO Integrity</strong>: All shared market benchmarks cite public SFC aggregates with zero PII and zero approval guarantees.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>五、同行引用与客户分流权威端点（附 <code>#ref=peer-brief-2027q1</code> 归因锚点）| Canonical Reference Links</h2>
+  <div class="link-grid">
+    <div class="link-item">
+      <strong>1. 2027 HK SFC Type 9 Market Data Whitepaper (EN / ZH-HK)</strong>
+      <a href="https://license.aiying.cc/en/hk/hk-sfc-type-9-market-data-whitepaper/#ref=peer-brief-2027q1">https://license.aiying.cc/en/hk/hk-sfc-type-9-market-data-whitepaper/#ref=peer-brief-2027q1</a>
+      <a href="https://license.aiying.cc/hk/hk-sfc-type-9-market-data-whitepaper/#ref=peer-brief-2027q1">https://license.aiying.cc/hk/hk-sfc-type-9-market-data-whitepaper/#ref=peer-brief-2027q1</a>
+    </div>
+    <div class="link-item">
+      <strong>2. Live Interactive SFC Conditions Dataset &amp; Open JSON/CSV</strong>
+      <a href="https://license.aiying.cc/en/hk-sfc-license-statistics/#ref=peer-brief-2027q1">https://license.aiying.cc/en/hk-sfc-license-statistics/#ref=peer-brief-2027q1</a>
+      <a href="https://license.aiying.cc/data/hk-sfc-stats.json#ref=peer-brief-2027q1">https://license.aiying.cc/data/hk-sfc-stats.json#ref=peer-brief-2027q1</a>
+    </div>
+    <div class="link-item">
+      <strong>3. Sell-Side S.132 Exit &amp; Confidential Desk (EN / ZH-HK)</strong>
+      <a href="https://license.aiying.cc/en/selling-licenses/#ref=peer-brief-2027q1">https://license.aiying.cc/en/selling-licenses/#ref=peer-brief-2027q1</a>
+      <a href="https://license.aiying.cc/hk/hk-sfc-licensed-corporation-exit-s132-share-transfer-guide/#ref=peer-brief-2027q1">https://license.aiying.cc/hk/hk-sfc-licensed-corporation-exit-s132-share-transfer-guide/#ref=peer-brief-2027q1</a>
+    </div>
+    <div class="link-item">
+      <strong>4. Buy-Side Apply vs. Acquire &amp; Type 1+4+9 Whitepaper</strong>
+      <a href="https://license.aiying.cc/en/hk-sfc-license-apply-vs-acquire/#ref=peer-brief-2027q1">https://license.aiying.cc/en/hk-sfc-license-apply-vs-acquire/#ref=peer-brief-2027q1</a>
+      <a href="https://license.aiying.cc/en/hk/hk-sfc-type-1-license-va-omnibus-frr-whitepaper/#ref=peer-brief-2027q1">https://license.aiying.cc/en/hk/hk-sfc-type-1-license-va-omnibus-frr-whitepaper/#ref=peer-brief-2027q1</a>
+    </div>
+    <div class="link-item">
+      <strong>5. HK OFC vs. LPF vs. Cayman SPC 3-Year TCO (Fund Synergy)</strong>
+      <a href="https://fund.aiying.cc/hk-ofc-vs-lpf-vs-cayman-spc-tco-guide-en/#ref=peer-brief-2027q1">https://fund.aiying.cc/hk-ofc-vs-lpf-vs-cayman-spc-tco-guide-en/#ref=peer-brief-2027q1</a>
+      <a href="https://fund.aiying.cc/hk-ofc-vs-lpf-vs-cayman-spc-3-year-tco-decision-guide.htm#ref=peer-brief-2027q1">https://fund.aiying.cc/hk-ofc-vs-lpf-vs-cayman-spc-3-year-tco-decision-guide.htm#ref=peer-brief-2027q1</a>
+    </div>
+    <div class="link-item">
+      <strong>6. HK 2025/26 UFE &amp; FIHV Tax Exemption &amp; Research Methodology</strong>
+      <a href="https://tax.aiying.cc/hk-ufe-fihv-digital-asset-tax-exemption-guide-en/#ref=peer-brief-2027q1">https://tax.aiying.cc/hk-ufe-fihv-digital-asset-tax-exemption-guide-en/#ref=peer-brief-2027q1</a>
+      <a href="https://license.aiying.cc/en/about-aiying-research/#ref=peer-brief-2027q1">https://license.aiying.cc/en/about-aiying-research/#ref=peer-brief-2027q1</a>
+    </div>
+  </div>
+
+  <div class="callout" style="margin-top: 8px;">
+    <strong>同行协作与数据引用指引 | Partner Desk &amp; Attribution</strong>：欢迎合作机构在客户简报、行业白皮书与内部知识库直接引用上述开放统计端点（署名 <code>AiYing Research</code>）。如需为客户预约买/卖双边路径评估或索取《HK Type 9 Apply vs. Acquire 3-Year TCO Excel 模型》，请通过 <code>https://license.aiying.cc/en/contact/#ref=peer-brief-2027q1</code> 或 <code>https://license.aiying.cc/contact/?side=seller#ref=peer-brief-2027q1</code> 接入。
+  </div>
+
+  <div class="footer-bar">
+    <span>Disclaimer: Informative empirical research only; not legal, tax, or investment advice. Zero PII under HK PDPO.</span>
+    <span>AiYing Research · Page 3 / 3</span>
+  </div>
+</div>
+
+</body>
+</html>
